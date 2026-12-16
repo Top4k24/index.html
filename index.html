@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Алексей Зверев — разработчик | Портфолио</title>
+<meta name="description" content="Сайт-портфолио Алексея Зверева: веб-разработка, автоматизация, аналитика данных. Санкт-Петербург.">
+<style>
+:root{--accent:#2f6fed;--dark:#1c2333;--muted:#5b6474;--light:#f5f7fb;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Segoe UI',Arial,sans-serif;color:var(--dark);background:#fff;line-height:1.65;}
+header{position:sticky;top:0;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.08);z-index:10;}
+nav{max-width:1000px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;flex-wrap:wrap;}
+.logo{font-weight:700;color:var(--accent);font-size:1.1rem;}
+nav ul{display:flex;gap:24px;list-style:none;}
+nav a{color:var(--dark);text-decoration:none;font-weight:500;}
+nav a:hover{color:var(--accent);}
+section{max-width:1000px;margin:auto;padding:64px 20px;}
+h1{font-size:2.2rem;line-height:1.25;}
+h2{font-size:1.6rem;margin-bottom:18px;border-bottom:2px solid var(--accent);display:inline-block;padding-bottom:4px;}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;margin-top:18px;}
+#home{background:var(--light);min-height:60vh;display:flex;flex-direction:column;justify-content:center;}
+#home p{max-width:560px;margin-top:14px;color:var(--muted);}
+.about{display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap;}
+.about img{width:220px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.12);}
+.about-text{flex:1;min-width:280px;}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.card{border:1px solid #e3e8f0;border-radius:10px;overflow:hidden;background:#fff;transition:transform .2s,box-shadow .2s;}
+.card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.12);}
+.card svg{display:block;width:100%;height:160px;background:var(--light);}
+.card figcaption{padding:10px 14px;font-size:.92rem;}
+form{display:flex;flex-direction:column;gap:12px;max-width:480px;}
+input,textarea{padding:12px;border:1px solid #cfd6e2;border-radius:8px;font:inherit;}
+input:focus,textarea:focus{outline:2px solid var(--accent);border-color:var(--accent);}
+button{background:var(--accent);color:#fff;border:none;padding:12px 24px;border-radius:8px;cursor:pointer;font:inherit;}
+button:hover{filter:brightness(1.1);}
+.error{color:#c62828;font-size:.88rem;display:none;}
+footer{background:var(--dark);color:#cfd6e2;padding:32px 20px;margin-top:40px;}
+.foot{max-width:1000px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;}
+.foot a{color:#fff;text-decoration:none;}
+.socials{display:flex;gap:14px;align-items:center;}
+.socials a{display:inline-flex;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.12);align-items:center;justify-content:center;}
+.socials svg{width:20px;height:20px;fill:#fff;}
+@media(max-width:1000px){.gallery{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:640px){.gallery{grid-template-columns:1fr;}h1{font-size:1.6rem;}section{padding:44px 16px;}}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <div class="logo">&lt;/&gt; А. Зверев</div>
+    <ul>
+      <li><a href="#home">Главная</a></li>
+      <li><a href="#about">Обо мне</a></li>
+      <li><a href="#portfolio">Портфолио</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home">
+  <h1>Разрабатываю сайты и автоматизирую рутину</h1>
+  <p>Меня зовут Алексей Зверев, я разработчик из Санкт-Петербурга. Делаю сайты, скрипты автоматизации и дашборды для аналитики. Работаю на стыке кода и данных: от вёрстки лендинга до pipelines на Python.</p>
+  <a class="btn" href="#portfolio">Смотреть работы</a>
+</section>
+
+<section id="about">
+  <h2>Обо мне</h2>
+  <div class="about">
+    <img src="photo.jpg" alt="Фото Алексея Зверева" onerror="this.style.display='none'">
+    <div class="about-text">
+      <p>Учусь в ГУАП на направлении, связанном с информационными технологиями. За два года собрал более десяти учебных и коммерческих проектов: интернет-витрины для локальных мастерских, телеграм-бота записи к врачу, скрипты обработки таблиц для студенческого совета.</p>
+      <p>Люблю, когда интерфейс не мешает, а помогает: поэтому в своих работах уделяю внимание адаптивности, скорости загрузки и понятной навигации. Свободно владею HTML, CSS, JavaScript, Python; изучаю SQL и Docker.</p>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>Портфолио</h2>
+  <div class="gallery">
+    <figure class="card">
+      <svg viewBox="0 0 200 120" role="img" aria-label="Дашборд аналитики"><rect width="200" height="120" fill="#f5f7fb"/><rect x="15" y="70" width="18" height="35" fill="#2f6fed"/><rect x="40" y="50" width="18" height="55" fill="#2f6fed"/><rect x="65" y="60" width="18" height="45" fill="#2f6fed"/><rect x="90" y="35" width="18" height="70" fill="#7aa5f5"/><rect x="115" y="45" width="18" height="60" fill="#2f6fed"/><rect x="140" y="25" width="18" height="80" fill="#7aa5f5"/><polyline points="15,55 60,40 105,30 160,15" fill="none" stroke="#1c2333" stroke-width="2"/></svg>
+      <figcaption>Дашборд успеваемости: подсчёт средних баллов и фильтры по дисциплинам.</figcaption>
+    </figure>
+    <figure class="card">
+      <svg viewBox="0 0 200 120" role="img" aria-label="Telegram-бот"><rect width="200" height="120" fill="#eef3fc"/><circle cx="60" cy="60" r="26" fill="#2f6fed"/><path d="M50 60l22-10-6 20-7-6-9 4z" fill="#fff"/><rect x="100" y="40" width="85" height="16" rx="8" fill="#fff" stroke="#cfd6e2"/><rect x="100" y="64" width="60" height="16" rx="8" fill="#fff" stroke="#cfd6e2"/></svg>
+      <figcaption>Telegram-бот записи: очередь, напоминания, статистика визитов.</figcaption>
+    </figure>
+    <figure class="card">
+      <svg viewBox="0 0 200 120" role="img" aria-label="Скрипты автоматизации"><rect width="200" height="120" fill="#f5f7fb"/><rect x="20" y="20" width="160" height="80" rx="8" fill="#1c2333"/><text x="32" y="45" fill="#7CFC9A" font-family="monospace" font-size="12">$ run report.py</text><text x="32" y="65" fill="#fff" font-family="monospace" font-size="12">done: 128 rows</text><text x="32" y="85" fill="#ffd54f" font-family="monospace" font-size="12">saved .xlsx</text></svg>
+      <figcaption>Автоотчёты из таблиц: сборка еженедельной сводки за 4 секунды.</figcaption>
+    </figure>
+    <figure class="card">
+      <svg viewBox="0 0 200 120" role="img" aria-label="Мобильная версия сайта"><rect width="200" height="120" fill="#eef3fc"/><rect x="70" y="12" width="60" height="96" rx="10" fill="#fff" stroke="#cfd6e2"/><rect x="78" y="26" width="44" height="8" rx="4" fill="#2f6fed"/><rect x="78" y="42" width="44" height="6" rx="3" fill="#cfd6e2"/><rect x="78" y="56" width="20" height="20" fill="#7aa5f5"/><rect x="102" y="56" width="20" height="20" fill="#2f6fed"/><rect x="78" y="84" width="44" height="10" rx="5" fill="#1c2333"/></svg>
+      <figcaption>Адаптивная вёрстка витрины: одна разметка для телефона и десктопа.</figcaption>
+    </figure>
+    <figure class="card">
+      <svg viewBox="0 0 200 120" role="img" aria-label="Импорт данных"><rect width="200" height="120" fill="#f5f7fb"/><rect x="30" y="30" width="50" height="60" rx="6" fill="#fff" stroke="#2f6fed"/><line x1="38" y1="44" x2="72" y2="44" stroke="#2f6fed" stroke-width="3"/><line x1="38" y1="56" x2="72" y2="56" stroke="#cfd6e2" stroke-width="3"/><line x1="38" y1="68" x2="72" y2="68" stroke="#cfd6e2" stroke-width="3"/><path d="M120 60h40m0 0l-12-12m12 12l-12 12" stroke="#2f6fed" stroke-width="3" fill="none"/><rect x="130" y="30" width="46" height="60" rx="6" fill="#2f6fed"/><text x="139" y="64" fill="#fff" font-family="monospace" font-size="14">DB</text></svg>
+      <figcaption>Миграция данных: перенос реестра клиентов в базу без потерь.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="contacts">
+  <h2>Контакты</h2>
+  <p>Напишите мне — отвечаю в течение суток.</p>
+  <form id="feedback" novalidate>
+    <label for="name">Имя</label>
+    <input id="name" name="name" type="text" required placeholder="Как к вам обращаться">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required placeholder="you@example.ru">
+    <div class="error" id="emailError">Проверьте адрес: должна быть собака @ и домен</div>
+    <label for="msg">Сообщение</label>
+    <textarea id="msg" name="msg" rows="4" required placeholder="Опишите задачу"></textarea>
+    <button type="submit">Отправить</button>
+  </form>
+</section>
+
+<footer>
+  <div class="foot">
+    <div>
+      <div>&copy; 2026 Зверев А. И. Все права защищены.</div>
+      <div><a href="tel:+79991234567">+7 999 123-45-67</a> · <a href="mailto:zverev@example.ru">zverev@example.ru</a></div>
+    </div>
+    <div class="socials">
+      <a href="https://t.me/username" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21.9 4.6 18.6 19c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.2 12.4 1.4 11c-1-.3-1-1 .2-1.5l19-7.3c.9-.3 1.6.2 1.3 1.4z"/></svg></a>
+      <a href="https://github.com/username" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5C5.7.5.6 5.6.6 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.6-3.9-1.6-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.9 1.2 1.9 1.2 3.2 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6a11.5 11.5 0 0 0 7.5-10.8C23.4 5.6 18.3.5 12 .5z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('feedback').addEventListener('submit', function(e){
+  e.preventDefault();
+  var email = document.getElementById('email').value.trim();
+  var err = document.getElementById('emailError');
+  var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+  err.style.display = ok ? 'none' : 'block';
+  if (ok) { alert('Сообщение отправлено. Спасибо!'); this.reset(); }
+});
+</script>
+</body>
+</html>
